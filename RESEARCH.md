@@ -9,7 +9,9 @@ Anyone who wants to order food online. This application targets people from all 
 ## Solution Proposal: 
 DeTour Food is an online food ordering application. Restaurants our the vendors for whom we will be customizing the application. Customers can order food online from any location via this application. They have the choice of selecting cuisines from various restaurants and receiving a single parcel for the same. The delivery network of the application provides this feature. A list of restaurants and cuisines are available from which customers can select their preferences. Based on a customer’s previous orders, their preferences are stored and displayed.  
 ## Data sources: 
-GrubHub or Zomato and Google Maps. 
+1. [GrubHub API](https://get.grubhub.com/legal/grubhub-restaurant-pos-api-terms.html) 
+2. [Zomato API](https://developers.zomato.com/api) 
+3. [Google Maps](https://developers.google.com/maps/documentation/javascript/tutorial) 
  
 # 2. LETGO NEU 
 ## Problem Statement: 
