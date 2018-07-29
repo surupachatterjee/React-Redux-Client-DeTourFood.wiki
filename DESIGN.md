@@ -1,5 +1,5 @@
 **DETOURFOOD - CLASS DIAGRAMS**
-
+**![ClassDiagram](https://github.com/surupachatterjee/DeTourFood/blob/master/Design/ClassDiagram.jpeg)**
 
 **DETOURFOOD - SEQUENCE DIAGRAMS**
 **![Register/LoginUseCase](https://github.com/surupachatterjee/DeTourFood/blob/master/Design/Sequence%20Diagram%20-%20DeTourFood%20-%20LoginRegister.jpeg)**
