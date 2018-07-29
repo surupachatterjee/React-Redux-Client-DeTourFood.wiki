@@ -1,4 +1,4 @@
-# The project proposal we have finalized is DETOUR FOOD. 
+###  The project proposal we have finalized is DETOUR FOOD. 
 
 **DETOURFOOD - CLASS DIAGRAMS**
 **![ClassDiagram](https://github.com/surupachatterjee/DeTourFood/blob/master/Design/ClassDiagram.jpeg)**
