@@ -1,1 +1,23 @@
-# Role 2: Manager
+# Manager
+The role of a manager is restricted to a restaurant. She/He has the privilege of registering the restaurant with us. A manager signs up on the website entering the restaurant details. Once the restaurant is registered with us, users can order food from these restaurants. 
+
+A manager can view the restaurant profile and update the profile page. She/He can see a link on the navbar saying logged in as their username. On clicking that a drop down menu appears on the left hand side of the screen where certain options are available, user details, addresses, orders, and restaurants. 
+
+The manager can click on a button Select By City by selecting his choice of city and then navigating to the list of restaurants. 
+
+A manager has the rights of updating the menu items on the restaurant page. 
+
+He can view all the details and also view and manage orders for the restaurant. 
+
+# Expected Behavior in Website
+ 
+Assume that Alice is the manager of a restaurant Bakery Nouveau. They want to register on our website. Alice will first click on the Login link visible on the navbar of our website. She will navigate to the Sign Up page and fill up all the details. After that's done, their restaurant will be visible on our website search.
+
+Once Alice clicks on Login she will navigate to the drop down menu by clicking on the logged in as Bakery Nouveau link on the website. She can see a list of options to update the profile, addresses and view restaurants and orders. 
+
+Alice can enter the city on the search bar at the top right corner of the website page. By clicking on the Search By City button she navigates to the Search Result page. There she can see her restaurant. On clicking that she navigates to the restaurant page and she sees her restaurant's featured image fetched from the API and below that the address of the restaurant. Below that there is a Menu Component which gives Alice the privilege of adding menu items. 
+
+Below the menu items, there is section which shows all the reviews available for the website. 
+
+She can also see the list of orders for her restaurant. And manage orders. 
+
