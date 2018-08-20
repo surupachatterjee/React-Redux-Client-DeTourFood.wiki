@@ -5,7 +5,7 @@ A manager can view the restaurant profile and update the profile page. She/He ca
 
 The manager can click on a button Select By City by selecting his choice of city and then navigating to the list of restaurants. 
 
-A manager has the rights of updating the menu items on the restaurant page. 
+A manager has the rights of updating the menu items on the restaurant page. The role of a manager is a subset of the chef role. Manager has all the rights for the restaurant registered.
 
 He can view all the details and also view and manage orders for the restaurant. 
 
