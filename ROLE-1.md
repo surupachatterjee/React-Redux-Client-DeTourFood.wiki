@@ -1,4 +1,4 @@
-# Role 1: User
+# User
 
 ### Expected Behavior:
 
