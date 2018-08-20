@@ -15,7 +15,7 @@ Assume that Alice is the manager of a restaurant Bakery Nouveau. They want to re
 
 Once Alice clicks on Login she will navigate to the drop down menu by clicking on the logged in as Bakery Nouveau link on the website. She can see a list of options to update the profile, addresses and view restaurants and orders. 
 
-Alice can enter the city on the search bar at the top right corner of the website page. By clicking on the Search By City button she navigates to the Search Result page. There she can see her restaurant. On clicking that she navigates to the restaurant page and she sees her restaurant's featured image fetched from the API and below that the address of the restaurant. Below that there is a Menu Component which gives Alice the privilege of adding menu items. 
+Alice can enter the city on the search bar at the top right corner of the website page. By clicking on the Search By City button she navigates to the Search Result page. There she can see her restaurant. On clicking that she navigates to the restaurant page and she sees her restaurant's featured image fetched from the API and below that the address of the restaurant. Below that there is a Menu Component which gives Alice the privilege of adding menu items. Alice has the option of updating the existing menu on the website. She can delete a menu item from the list or rename something, change the prices or add new items. 
 
 Below the menu items, there is section which shows all the reviews available for the website. 
 
