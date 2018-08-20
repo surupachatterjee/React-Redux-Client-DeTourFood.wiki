@@ -11,13 +11,13 @@ He can view all the details and also view and manage orders for the restaurant.
 
 # Expected Behavior in Website
  
-Assume that Alice is the manager of a restaurant Bakery Nouveau. They want to register on our website. Alice will first click on the Login link visible on the navbar of our website. She will navigate to the Sign Up page and fill up all the details. After that's done, their restaurant will be visible on our website search.
+Assume that Bob is the manager of a restaurant Bakery Nouveau. They want to register on our website. Bob will first click on the Login link visible on the navbar of our website. He will navigate to the Sign Up page and fill up all the details. After that's done, their restaurant will be visible on our website search.
 
-Once Alice clicks on Login she will navigate to the drop down menu by clicking on the logged in as Bakery Nouveau link on the website. She can see a list of options to update the profile, addresses and view restaurants and orders. 
+Once Bob clicks on Login he will navigate to the drop down menu by clicking on the logged in as Bakery Nouveau link on the website. He can see a list of options to update the profile, addresses and view restaurants and orders. 
 
-Alice can enter the city on the search bar at the top right corner of the website page. By clicking on the Search By City button she navigates to the Search Result page. There she can see her restaurant. On clicking that she navigates to the restaurant page and she sees her restaurant's featured image fetched from the API and below that the address of the restaurant. Below that there is a Menu Component which gives Alice the privilege of adding menu items. Alice has the option of updating the existing menu on the website. She can delete a menu item from the list or rename something, change the prices or add new items. 
+Bob can enter the city on the search bar at the top right corner of the website page. By clicking on the Search By City button he navigates to the Search Result page. There he can see his restaurant. On clicking that he navigates to the restaurant page and he sees his restaurant's featured image fetched from the API and below that the address of the restaurant. Below that there is a Menu Component which gives Bob the privilege of adding menu items. Bob has the option of updating the existing menu on the website. He can delete a menu item from the list or rename something, change the prices or add new items. 
 
 Below the menu items, there is section which shows all the reviews available for the website. 
 
-She can also see the list of orders for her restaurant. And manage orders. 
+He can also see the list of orders for her restaurant. And manage orders. 
 
