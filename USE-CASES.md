@@ -35,10 +35,28 @@ Admins have access to every user and restaurant who have registered with us. The
 
 Premium users can view other users profiles and view the reviews written by them. They can view the public profile information of other users. 
 
-### Use Case 6 : user related to a domain object
+### Use Case 6 : User related to a domain object
 
 Premium users can order food online. They can add the menu items from the menu and confirm their order. They have the privilege to write reviews about restaurants. Users can add multiple addresses. They might have a primary and secondary addresses.
 
+### Use Case 7 : Domain object related to another domain object
 
+In our website many domain objects are linked to each other. Starting with users, users are related to the restaurants, reviews, order, address, and admin. Users can order from many restaurants. When users register on our website they can write reviews. They can update multiple addresses on their profile. And admin have CRUD rights over the user object.
 
+Restaurants are linked with menu, orders, user and admin. Restaurants have menus and menus have menu items. Users can order from restaurants. The orders for a particular restaurant are linked with them. And admin have CRUD rights over the user object.
 
+### Use Case 8 : Admin creates a user
+
+Admin can create two types of users. One is a premium user and one is a restaurant. So an admin can register as both. Admin can update the profile information of users. Admin can CRUD reviews of users. Admin can order food from the menu. Admin can confirm orders. 
+
+### Use Case 9 : Admin lists all users
+
+Admin can view the list of all users on a page. All the users registered with the website will be displayed. 
+
+### Use Case 10 : Admin edits/updates a particular user
+
+Admin can edit and update a particular user's profile information.
+
+### Use Case 11 : Admin removes a user
+
+Admin can delete a user from the list of registered users.
