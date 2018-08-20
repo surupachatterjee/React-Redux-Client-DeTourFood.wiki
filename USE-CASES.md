@@ -55,8 +55,12 @@ Admin can view the list of all users on a page. All the users registered with th
 
 ### Use Case 10 : Admin edits/updates a particular user
 
-Admin can edit and update a particular user's profile information.
+Admin can create a new user, update the existing list of users. And can delete a user. Admin can edit and update a particular user's profile information. He can also add addresses for users. 
 
 ### Use Case 11 : Admin removes a user
 
 Admin can delete a user from the list of registered users.
+
+### Use Case 12 : Admin approves a restaurant
+
+Admin has the right to approve a restaurant on our website. Once admin approves the restaurant, the restaurant appears in the list of active restaurants. Admin can set the state of restaurants to inactive as well. 
