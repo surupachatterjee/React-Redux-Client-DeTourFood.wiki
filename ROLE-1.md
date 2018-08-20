@@ -11,13 +11,13 @@ Premium users are those users who have registered with our website. They have an
 ### Expected Behavior in Website:
 
 1. **Anonymous Users**
-Let's assume Mike is an anonymous user. He navigates to our website. 
+Let's assume Alice is an anonymous user. She navigates to our website. 
 
-There is a nav bar at the top of the screen with a few options. On the right hand top corner of the screen there is a search bar with a button next to it, which says Search By City. He can select a city of his choice from the available options and click on the button Search By City. Once he clicks on that button, the website navigates to a search page which shows the list of restaurants who are registered with us for that city. 
+There is a nav bar at the top of the screen with a few options. On the right hand top corner of the screen there is a search bar with a button next to it, which says Search By City. She can select a city of his choice from the available options and click on the button Search By City. Once she clicks on that button, the website navigates to a search page which shows the list of restaurants who are registered with us for that city. 
 
-Now under each restaurant name, there is a button Order Now. Once he clicks on that, he navigates to the restaurant details page. There he can see the featured image for that restaurant and the address of the restaurant below it. In the body of the page the menu for that particular restaurant is displayed. He can see the menu. 
+Now under each restaurant name, there is a button Order Now. Once she clicks on that, he navigates to the restaurant details page. There she can see the featured image for that restaurant and the address of the restaurant below it. In the body of the page the menu for that particular restaurant is displayed. She can see the menu. 
 
-Below the menu there is a review section. He can read reviews for that restaurant.
+Below the menu there is a review section. She can read reviews for that restaurant.
 
 2. **Premium Users**  
 Let's assume Alice wants to be a premium user. 
